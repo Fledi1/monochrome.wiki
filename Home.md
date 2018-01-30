@@ -1,1 +1,2 @@
-Welcome to the monochrome wiki!
+### Welcome to the monochrome wiki!
+
